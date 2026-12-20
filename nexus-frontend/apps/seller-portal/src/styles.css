@@ -1,0 +1,46 @@
+:root {
+  --color-text: #172b3a;
+  --color-background: #f5f7f9;
+  --color-surface: #fff;
+  --color-border: #d7e0e6;
+  --color-accent: #315d72;
+
+  font-family: system-ui, sans-serif;
+  color: var(--color-text);
+  background: var(--color-background);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+.shell {
+  width: min(100% - 2rem, 52rem);
+  margin: min(18vh, 8rem) auto;
+  padding: clamp(1.5rem, 5vw, 3rem);
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  background: var(--color-surface);
+}
+
+.eyebrow {
+  color: var(--color-accent);
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.15;
+}
+
+.shell > p:last-child {
+  line-height: 1.6;
+}

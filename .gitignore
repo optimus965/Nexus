@@ -1,0 +1,61 @@
+# macOS and editor files
+.DS_Store
+.AppleDouble
+._*
+.idea/
+*.iml
+.vscode/
+*.swp
+*~
+
+# Java and Gradle output
+.run/
+.gradle/
+build/
+out/
+*.class
+*.log
+hs_err_pid*
+local.properties
+
+# Node, pnpm, React, and TypeScript output
+node_modules/
+.pnpm-store/
+.vite/
+.turbo/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.*.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+
+# Terraform state, local configuration, and plans
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+*.tfplan
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Docker local data and personal Compose overrides
+.docker/
+docker-data/
+.docker-data/
+compose.override.yml
+docker-compose.override.yml
